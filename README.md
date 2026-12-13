@@ -1,5 +1,5 @@
 # Ex07 Smiley Drawing using HTML5 Canvas
-## Date:
+## Date:13-12-2026
 ## AIM:
 To design a web application to draw a smiley face using HTML5 Canvas and JavaScript.
 ## DESIGN STEPS:
@@ -23,10 +23,60 @@ Validate the HTML and CSS code and execute the web application in Localhost.
 
 ## PROGRAM
 
+```
+<html>
+    <head>
+        <title>Emoji</title>
+        <style>
+            canvas
+            {
+                border: 4px solid black;
+            }
+        </style>
+    </head>
+    <body>
+        <h1 align="center">HANNAH VASANTHI A</h1>
+        <h2 align="center">212226240034</h2>
+        <canvas id="graph" width="600" height="600"></canvas>
+        <script>
+            var c=document.getElementById('graph');
+            var ctx=c.getContext('2d');
+            ctx.beginPath();
+            ctx.arc(300,300,150,0,2*Math.PI);
+            ctx.fillStyle= 'grey';
+            ctx.fill();
+            ctx.beginPath();
+            ctx.arc(250,250,20,0,2*Math.PI);
+            ctx.fillStyle= 'white';
+            ctx.fill();
+            ctx.beginPath();
+            ctx.arc(250,255,15,0,2*Math.PI);
+            ctx.fillStyle= 'black';
+            ctx.fill();
+            ctx.beginPath();
+            ctx.arc(350,250,20,0,2*Math.PI);
+            ctx.fillStyle= 'white';
+            ctx.fill();
+            ctx.beginPath();
+            ctx.arc(350,255,15,0,2*Math.PI);
+            ctx.fillStyle= 'black';
+            ctx.fill();
+            ctx.beginPath();
+            ctx.arc(300,320,65,0,Math.PI);
+            ctx.fillStyle= 'red';
+            ctx.fill();
+           
+            
+        </script>
+    </body>
+</html>
+
+
+```
 
 
 ## OUTPUT
-
+![alt text](image.png)
 
 
 ## RESULT
